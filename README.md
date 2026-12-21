@@ -1,6 +1,6 @@
 ### Hi, I'm Patrick de Bruijn 👋
 
-I'm a PhD candidate in physical oceanography at [Delft University of Technology](https://www.tudelft.nl/en/), working on coastally trapped waves and the oceanic waveguide.
+I'm a PhD candidate in physical oceanography at Delft University of Technology, working on coastally trapped waves and the oceanic waveguide.
 
 🌐 **Website:** [patrickjdebruijn.github.io](https://patrickjdebruijn.github.io/)
 
